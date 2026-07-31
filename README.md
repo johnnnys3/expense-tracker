@@ -1,5 +1,11 @@
 # Expense Tracker
 
+![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Celery](https://img.shields.io/badge/Celery-37814A?logo=celery&logoColor=white)
+![License](https://img.shields.io/badge/license-unspecified-lightgrey)
+
 A full-stack app for logging expenses and seeing totals by month/category. Flask + PostgreSQL API with JWT auth and a Celery-based account-deletion pipeline, plus a React SPA on top.
 
 ## Stack
@@ -99,3 +105,7 @@ docker run -p 8000:8000 --env-file .env expense-tracker
 
 - No JWT blocklist — a token issued before a soft-delete stays valid until it naturally expires.
 - The daily account-purge job is wired and tested, but the Celery beat scheduler only runs when started manually — there's no deployed scheduler triggering it on a real schedule.
+
+## License
+
+No license specified.
