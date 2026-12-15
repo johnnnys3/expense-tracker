@@ -4,7 +4,6 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![Celery](https://img.shields.io/badge/Celery-37814A?logo=celery&logoColor=white)
-![License](https://img.shields.io/badge/license-unspecified-lightgrey)
 
 A full-stack app for logging expenses and seeing totals by month/category. Flask + PostgreSQL API with JWT auth and a Celery-based account-deletion pipeline, plus a React SPA on top.
 
@@ -100,8 +99,4 @@ API summary (all routes except `/auth/register` and `/auth/login` require `Autho
 
 ## Contributing
 
-Contributions are welcome. Fork the repository, create a feature branch, and open a pull request describing your changes.
-
-## License
-
-No license specified.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branching, commit and pull request workflow.
